@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Mercedes-Benz-190E-EvoII</title>
+    <style>
+     {
+      display: none;
+      margin-top: 15px;
+      width: 10px;
+    }
+    </style>
+
+  </head>
+  <body>
+    <div class="C1">
+      <h1>The Mercedes-Benz 190E Evolution II</h1>
+      <h2>"Baby Benz"</h2>
+      <h4>Click the button to show and hide the car!</h4>
+      <p></p>
+      <script>
+        function ToggleImage() {
+          var img = document.getElementById("190e");
+          if (img.style.display === "none") {
+            img.style.display = "block";
+            document.getElementById("hide").innerHTML = "Hide Image";
+          }
+          else {
+
+          img.style.display = "none";
+          document.getElementById("hide").innerHTML = "Show Image";
+        }
+
+
+        }
+      </script>
+      <img id="190e" src="/img/190e.jpg" alt="190e">
+      <p>
+        <button type="button" onclick="ToggleImage()" id="toggle">Hide Image</button>
+      </p>
+      <p>Introduced in 1982 and known as the “Baby Benz,” the 190 model was Mercedes-Benz's first modern compact offering, designed under Head of Styling Bruno Sacco. To market the model, Mercedes-Benz first considered entering it in the World Rally Championship, but the adoption of sophisticated all-wheel-drive systems by its competitors in the early 1980s led to those plans being abandoned. The brand’s competitive ambitions for the model were instead directed toward the Deutsche Tourenwagen Meisterschaft (DTM; “German Touring Car Championship”), where it would face off against the first-generation BMW M3 in one of motorsport’s classic rivalries.
+
+        To meet the homologation threshold for DTM, 500 roadgoing examples of each performance variant of the 190 E had to be built to qualify the cars for competition. The Evolution II, the ultimate iteration of the car, brought increased power and a distinctive aerodynamic treatment that enabled the model to finally claim its first DTM Championship over rival BMW.
+      </p>
+    </div>
+    <h6>Navigation</h6>
+  <nav>
+    <a href="index.html">Home Page</a>
+    <a href="Audi-Rs6-2010.html">Audi RS6</a>
+    <a href="Porsche-911-930-T.html">Porsche 911</a>
+  </nav>
+  </body>
+</html>

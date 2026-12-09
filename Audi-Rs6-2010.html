@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+  <title>Audi-Rs6-Avant-2008-2010</title>
+  <style>
+    {
+      display: none;
+      margin-top: 15px;
+      width: 10px;
+    }
+  </style>
+</head>
+  <body>
+    <div class="C2">
+      <h1>The Audi Rs6 Avant (2008-2010)</h1>
+        <h2>"Thor's Hammer"</h2>
+           <h4>Click this button to show and hide the car!</h4>
+             <script>
+                function ToggleImage() {
+                  var img = document.getElementById("RS6");
+                  if (img.style.display === "none") {
+                    img.style.display = "block";
+                    document.getElementById("hide").innerHTML = "Hide Image";
+                  }
+                  else {
+
+                    img.style.display = "none";
+                    document.getElementById("hide").innerHTML = "Show Image";
+                  }
+
+
+                }
+              </script>
+            <img id="RS6" src="/img/RS6.jpg" alt="RS6">
+            <p>
+              <button type="button" onclick="ToggleImage()" id="toggle">Hide Image</button>
+            </p>
+            <p> Developed by Audi’s high-performance division, quattro GmbH, at Neckarsulm, the C6 RS6 took the
+              understated practicality of an A6 Avant and stuffed it with an engine closely related to the V10 found in the Audi R8 and Lamborghini Gallardo. By bolting on two turbochargers, dry-sump lubrication, and direct fuel injection, Audi extracted an astonishing 426 kW (580 PS) and 650 Nm of torque, sent through a reinforced 6-speed Tiptronic automatic and permanent quattro all-wheel drive.
+              That massive power pushed the two-tonne wagon from 0 to 100 km/h in just 4.6 seconds, placing it squarely in supercar territory while still offering 1,660 litres of boot space with the rear seats folded.
+            </p>
+    </div>
+    <h6>Navigation</h6>
+    <nav>
+    <a href="index.html">Home Page</a>
+    <a href="Mercedes-Benz-190E.html">190E</a>
+    <a href="Porsche-911-930-T.html">Porsche 911</a>
+    </nav>
+  </body>
+</html>
